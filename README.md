@@ -76,3 +76,4 @@ The app uses hash routing (`#/country/EGY`), so it works on GitHub Pages with no
 ## Next step: a backend
 A small ASP.NET Core Web API could serve the country data, call the weather and exchange-rate APIs, cache the results,
 and store each user's saved countries and rate history in a database.
+# country-explorer
